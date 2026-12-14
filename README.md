@@ -49,6 +49,8 @@ Use this on-demand request:
 
 Direct GitHub retrieval and ordinary native execution do not require UCIT.
 
+For copy-ready, adaptable installation, onboarding and read-only verification prompts, see [Reusable Prompt Templates](codex-integration-template.md#reusable-prompt-templates). Retain sufficient project-owned prompts and use only the applicable operation.
+
 ## Adoption
 
 Use UCIT on demand or optionally adopt a single reference in an existing designated project integration-maintenance instruction. Follow [Adoption and Change-aware Maintenance](codex-integration-template.md#adoption-and-change-aware-maintenance) for the canonical adoption text and rules. Apply the current blacklist before preparing or saving adoption instructions. Do not create a new global instruction or change project settings merely to adopt the template. No adoption or downstream updates occur automatically.
