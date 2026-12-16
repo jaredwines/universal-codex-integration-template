@@ -26,7 +26,7 @@ UCIT is consulted only when creating, improving, reviewing or maintaining an int
 | Both independent needs | Both, with distinct responsibilities |
 | No persistent integration required | Direct authorized source retrieval |
 
-The [Universal README Template](https://github.com/jaredwines/universal-readme-template) standardizes documentation independently. [Optimon](https://github.com/jaredwines/optimon) governs applicable planning and optional audits. The [Project Source Framework](https://github.com/jaredwines/project-source-framework) applies only to ChatGPT Projects. The [AI Project Registry](https://github.com/jaredwines/ai-projects) provides optional discovery, not execution authority. These are distinct responsibilities, not required runtime dependencies of UCIT.
+The [Universal README Template](https://github.com/jaredwines/universal-readme-template) standardizes documentation independently. [Optimon](https://github.com/jaredwines/optimon) governs applicable planning and optional audits. The [Project Source Framework](https://github.com/jaredwines/project-source-framework) applies only to ChatGPT Projects. The [AI Project Registry (APR)](https://github.com/jaredwines/ai-project-registry) provides optional discovery, not execution authority. These are distinct responsibilities, not required runtime dependencies of UCIT.
 
 ## Installation
 
